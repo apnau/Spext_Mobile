@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- 2025-09-07: Add fallback for missing data
 - 2025-10-01: fix(ui): fix memory leak in worker
 - 2025-11-04: Update dependencies
 - 2026-02-02: Add missing null check
